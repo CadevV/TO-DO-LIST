@@ -30,6 +30,10 @@ app.get('/', (req: Request, res: Response) =>{
     res.status(200).json({server: "SERVER ESTA RODANDO"});
 })
 
+app.get('/tasks', (req: Request, res: Response) =>{
+    res.json(tasks);
+})
+
 app.post('/tasks', (req: Request, res: Response) =>{
     const validatedData = schemaTask.safeParse(req.body);
 
@@ -55,10 +59,6 @@ app.delete('/tasks/:id', (req: Request, res: Response) =>{
     tasks = tasks.filter(el => el.id !== Number(taskId));
 
     res.status(200).json({ message: "Tarefa deletada com sucesso" });
-})
-
-app.get('/tasks', (req: Request, res: Response) =>{
-    res.status(200).json(tasks);
 })
 
 app.patch('/tasks/:id', (req: Request, res: Response) =>{
