@@ -1,0 +1,91 @@
+# Dependências
+node_modules/
+vendor/
+
+# Build e compilação
+dist/
+build/
+out/
+target/
+*.class
+*.tsbuildinfo
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache
+.cache/
+.vite/
+.parcel-cache/
+.turbo/
+.eslintcache
+.npm/
+.gradle/
+
+# Testes
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# IDEs e editores
+.vscode/
+.idea/
+*.iml
+.history/
+.settings/
+.classpath
+.project
+nbproject/private/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Certificados e chaves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Bancos de dados locais
+*.sqlite
+*.sqlite3
+*.db
+
+# Frameworks
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+.vercel/
+.netlify/
+
+# Laravel
+/public/build/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/
