@@ -4,6 +4,10 @@ const getTaskApi = async () => {
   try {
     const resposta = await fetch(`${URL_BASE}/tasks`);
 
+    if (!resposta.ok) {
+      throw new Error("Erro ao buscar tarefas");
+    }
+
     const dados = resposta.json();
 
     return dados;
@@ -22,6 +26,10 @@ const postTaskApi = async (task) => {
       body: JSON.stringify(task),
     });
 
+    if(!resposta.ok) {
+      throw new Error("Erro ao criar a tarefa");
+    }
+
     const dados = resposta.json();
 
     return dados;
@@ -35,6 +43,11 @@ const deleteTaskApi = async (id) => {
     const resposta = await fetch(`${URL_BASE}/tasks/${id}`, {
       method: "DELETE",
     });
+
+    if(!resposta.ok) {
+      throw new Error("Erro ao deletar a tarefa");
+    }
+
     const dados = resposta.json();
 
     return dados;
@@ -52,6 +65,11 @@ const updateTaskApi = async (id, task) => {
       },
       body: JSON.stringify(task),
     });
+
+    if(!resposta.ok) {
+      throw new Error("Erro ao atualizar a tarefa");
+    }
+
     const dados = resposta.json();
 
     return dados;
